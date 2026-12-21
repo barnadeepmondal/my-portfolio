@@ -91,7 +91,7 @@ const Home = () => {
               <img
                 src={profile}
                 alt="Barnadeep Mondal"
-                className="w-full h-full object-contain object-center"
+                className="w-full h-full  object-center"
               />
             </div>
           </div>
