@@ -26,7 +26,7 @@ const Home = () => {
             </h1>
 
             <h2 className="text-2xl md:text-3xl font-semibold text-gray-600 mt-6">
-              Full Stack Developer
+              Full Stack Developer / MERN Stack Developer
             </h2>
 
             <p className="text-gray-500 leading-8 mt-6 max-w-xl">
@@ -91,7 +91,7 @@ const Home = () => {
               <img
                 src={profile}
                 alt="Barnadeep Mondal"
-                className="w-full h-full object-contain p-3"
+                className="w-full h-full object-contain object-center"
               />
             </div>
           </div>
