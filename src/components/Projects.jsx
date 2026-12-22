@@ -31,7 +31,7 @@ const projects = [
     technologies: ["React.js", "JavaScript", "Tailwind CSS"],
     image: ecommerceImage,
     liveLink: "https://ecommerce1-taupe-omega.vercel.app/",
-    githubLink: "",
+    githubLink: "https://github.com/barnadeepmondal/Ecommerce1",
   },
   {
     title: "Counter App",
@@ -41,7 +41,7 @@ const projects = [
     technologies: ["React.js", "JavaScript", "React Hooks"],
     image: counterImage,
     liveLink: "https://counter-kappa-ashen.vercel.app/",
-    githubLink: "",
+    githubLink: "https://github.com/barnadeepmondal/Counter",
   },
 ];
 
